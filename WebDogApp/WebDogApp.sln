@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37628.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebDogApp", "WebDogApp.csproj", "{AFF2BF0A-01D3-4EA9-B0D9-6D04D2DF5A9D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebDogApp.Infrastructure", "..\WebDogApp.Infrastructure\WebDogApp.Infrastructure.csproj", "{D0005511-F628-468F-8309-E84A0CCE0385}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebDogApp.Core", "..\WebDogApp.Core\WebDogApp.Core.csproj", "{4D738054-2DC2-4E81-88F5-16EAF9267D70}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AFF2BF0A-01D3-4EA9-B0D9-6D04D2DF5A9D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AFF2BF0A-01D3-4EA9-B0D9-6D04D2DF5A9D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AFF2BF0A-01D3-4EA9-B0D9-6D04D2DF5A9D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AFF2BF0A-01D3-4EA9-B0D9-6D04D2DF5A9D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D0005511-F628-468F-8309-E84A0CCE0385}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D0005511-F628-468F-8309-E84A0CCE0385}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D0005511-F628-468F-8309-E84A0CCE0385}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D0005511-F628-468F-8309-E84A0CCE0385}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4D738054-2DC2-4E81-88F5-16EAF9267D70}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4D738054-2DC2-4E81-88F5-16EAF9267D70}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4D738054-2DC2-4E81-88F5-16EAF9267D70}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4D738054-2DC2-4E81-88F5-16EAF9267D70}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {037EF489-9135-4628-AADD-7CDE323E0618}
+	EndGlobalSection
+EndGlobal
